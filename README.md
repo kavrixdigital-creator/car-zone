@@ -1,11 +1,34 @@
-<div align="center">
+# CAR ZONE SERVICE STATION — Static Website Concept (`car-zone`)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Unofficial interactive website concept for **CAR ZONE SERVICE STATION** (Plot A-581, Sector 11-B, North Karachi). Built as a 100% static React + Vite + Tailwind CSS application with zero backend dependencies, zero paid APIs, and zero secrets.
 
-  <h1>Built with AI Studio</h2>
+## Configuration Summary
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **GitHub Username:** `kavrixdigital-creator`
+- **Repository Name:** `car-zone`
+- **Production Base Path:** `/car-zone/` (configured in `vite.config.ts`)
+- **Target GitHub Pages URL:** `https://kavrixdigital-creator.github.io/car-zone/`
+- **Search Indexing:** Disabled (`noindex, nofollow` in `index.html`) for unofficial concept demo presentation.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Local Development
 
-</div>
+```bash
+npm install
+npm run dev
+```
+
+## Production Build Verification
+
+```bash
+npm run lint
+npm run build
+```
+
+The production bundle is generated in `dist/` with bundled assets referencing `/car-zone/assets/...`.
+
+## GitHub Pages Deployment
+
+1. Push this project to `https://github.com/kavrixdigital-creator/car-zone` on the `main` branch.
+2. In the GitHub repository, open **Settings → Pages**.
+3. Under **Build and deployment → Source**, choose **GitHub Actions**.
+4. The workflow in `.github/workflows/deploy.yml` automatically typechecks, builds `dist/`, and deploys to GitHub Pages.
